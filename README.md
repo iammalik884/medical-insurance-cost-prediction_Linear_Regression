@@ -1,2 +1,9 @@
-# medical-insurance-cost-prediction_Linear_Regression
-This project predicts medical insurance prices using machine learning by analyzing factors like age, BMI, smoking status, and region to estimate a person's expected insurance cost.
+# Medical Insurance Price Prediction
+
+This project predicts medical insurance charges using Machine Learning.  
+The model uses factors like **age**, **sex**, **bmi**, **children**, **smoker**, and **region** to estimate the insurance cost.
+
+---
+
+
+
